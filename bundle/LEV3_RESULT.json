@@ -1,0 +1,79 @@
+{
+ "hypotheses": {
+  "H1": {
+   "ci95": [
+    -0.0096,
+    0.026
+   ],
+   "holm_pass": false,
+   "mean_diff": 0.0079,
+   "non_ties": 28,
+   "p": 0.714206,
+   "wins": 13
+  },
+  "H2": {
+   "ci95": [
+    0.0057,
+    0.0332
+   ],
+   "holm_pass": false,
+   "mean_diff": 0.0186,
+   "non_ties": 14,
+   "p": 0.089783,
+   "wins": 10
+  },
+  "H3": {
+   "ci95": [
+    -0.0382,
+    -0.0024
+   ],
+   "holm_pass": false,
+   "mean_diff": -0.0197,
+   "non_ties": 17,
+   "p": 0.998825,
+   "wins": 3
+  },
+  "H4": {
+   "ci95": [
+    0.0112,
+    0.1828
+   ],
+   "holm_pass": false,
+   "mean_diff": 0.0936,
+   "non_ties": 36,
+   "p": 0.066249,
+   "wins": 23
+  }
+ },
+ "lineages": 40,
+ "prereg_sha256": "4a71d66ba6980a3cb5de45743593fc6bf4acb60c7fb1570a726431959abb24b2",
+ "rows_sha256": "2819564f26ef0ec0c0df749a0f6a41208b2a46f2c40ff223760d92ae92fdf8f3",
+ "schema": "cain42.lev3.result.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "LEV-3",
+ "summary": {
+  "auc_mean": {
+   "DEEP": 0.4074,
+   "DEEPER": 0.3876,
+   "WIDE": 0.3995,
+   "WIDE6": 0.3887
+  },
+  "fidelity_spearman": {
+   "one_world": 0.6079,
+   "three_worlds": 0.7015
+  },
+  "oracle_mean": {
+   "of18": 0.462,
+   "of3": 0.3937,
+   "of6": 0.4305
+  },
+  "random_pick_mean": 0.3285,
+  "regret_mean": {
+   "DEEP": 0.0231,
+   "DEEPER": 0.0061,
+   "WIDE": 0.0626,
+   "WIDE6": 0.0417
+  }
+ },
+ "verdict": "NOT_SUPPORTED"
+}

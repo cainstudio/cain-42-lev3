@@ -1,0 +1,25 @@
+{
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "LEV3_LIMITATIONS.md": "331c93e1eb8925ac115d9da80c6f9574c283a9b4fb796e482ef2632073e3a44f",
+  "LEV3_PREREGISTRATION.json": "4a71d66ba6980a3cb5de45743593fc6bf4acb60c7fb1570a726431959abb24b2",
+  "LEV3_REPORT.md": "29b4b946a5a05770e910dcb4754a9859f5d6642ef23eb08af1e4f66d732d81dc",
+  "LEV3_RESULT.json": "fb16cb695e633d797870eb4a04f89312259f72440c567892f733e484b420d821",
+  "LEV3_ROWS.json": "2819564f26ef0ec0c0df749a0f6a41208b2a46f2c40ff223760d92ae92fdf8f3",
+  "LEV3_SEEDS_REVEALED.json": "7027a79030af62b576a6b5101b303ac1b933d9debbffb984fa6126e9d74dbbf1",
+  "verify_lev3_offline.py": "2c1ff1dad763f50fe9b5d4d24a731b4247c3f4039f8a37a6e3ca684bf948fed6"
+ },
+ "lineages": 40,
+ "merkle_root": "2bde9cae19b448a1ebb7a950feef671fca6e19d088d0ca8f476f12ac4f56268f",
+ "model_calls": 0,
+ "name": "e486-lev3-selection-fidelity-2026-12-01",
+ "prereg_sha256": "4a71d66ba6980a3cb5de45743593fc6bf4acb60c7fb1570a726431959abb24b2",
+ "public_key": "d61ca126ba8de4ca8c5d2c494b3736a1e559cf1d1de6fe72891038f5668973df",
+ "schema": "cain42.lev3.manifest.v1",
+ "signature": "53c18f8bb13192009a3bc4bf2b31097121dfdb10aa44affe503934df7ba9a703f375fd0be0a5cedee60cc8bf6f67e95ebcc1c343a8dbf7aa19761f9b85fa790b",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "LEV-3",
+ "verdict": "NOT_SUPPORTED",
+ "verifier": "verify_lev3_offline.py"
+}
